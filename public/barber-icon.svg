@@ -17,32 +17,6 @@
   <rect width="512" height="512" rx="112" fill="url(#black)"/>
   <rect x="26" y="26" width="460" height="460" rx="88" fill="none" stroke="url(#gold)" stroke-width="12"/>
 
-  <!-- Peine, esquina superior izquierda -->
-  <g transform="translate(52 55) rotate(-18)" fill="none" stroke="#f7f1df" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="0" y="14" width="112" height="22" rx="11" fill="url(#gold)" stroke="url(#gold)"/>
-    <path d="M14 36v35M28 36v42M42 36v35M56 36v48M70 36v35M84 36v42M98 36v35"/>
-  </g>
-
-  <!-- Tijeras, esquina superior derecha -->
-  <g transform="translate(373 54) rotate(32)" fill="none" stroke="#f7f1df" stroke-width="8" stroke-linecap="round">
-    <circle cx="28" cy="22" r="18"/>
-    <circle cx="28" cy="78" r="18"/>
-    <path d="M40 33l44 13M40 67l44-13" stroke="url(#gold)"/>
-  </g>
-
-  <!-- Navaja de barbero, esquina inferior izquierda -->
-  <g transform="translate(43 355) rotate(18)">
-    <rect x="0" y="0" width="116" height="76" rx="38" fill="#1a1a17" stroke="url(#gold)" stroke-width="8"/>
-    <path d="M17 39c25-25 52-29 82-11-28 5-47 20-58 38-16-5-24-14-24-27z" fill="#f7f1df" stroke="#245fa4" stroke-width="5" stroke-linejoin="round"/>
-  </g>
-
-  <!-- Brocha de afeitar, esquina inferior derecha -->
-  <g transform="translate(348 354) rotate(-18)">
-    <path d="M36 83c14-25 41-25 55 0l13 44H23z" fill="#d4af37" stroke="#f7f1df" stroke-width="7" stroke-linejoin="round"/>
-    <ellipse cx="64" cy="58" rx="38" ry="30" fill="#f7f1df" stroke="url(#gold)" stroke-width="7"/>
-    <rect x="52" y="109" width="24" height="42" rx="12" fill="#245fa4" stroke="#f7f1df" stroke-width="5"/>
-  </g>
-
   <circle cx="256" cy="101" r="58" fill="#f7f1df" stroke="url(#gold)" stroke-width="14"/>
   <circle cx="256" cy="411" r="58" fill="#f7f1df" stroke="url(#gold)" stroke-width="14"/>
 
