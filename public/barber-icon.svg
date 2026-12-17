@@ -17,19 +17,23 @@
   <rect width="512" height="512" rx="112" fill="url(#black)"/>
   <rect x="26" y="26" width="460" height="460" rx="88" fill="none" stroke="url(#gold)" stroke-width="12"/>
 
-  <ellipse cx="256" cy="101" rx="94" ry="30" fill="#171511" stroke="url(#gold)" stroke-width="14"/>
-  <ellipse cx="256" cy="411" rx="94" ry="30" fill="#171511" stroke="url(#gold)" stroke-width="14"/>
+  <circle cx="256" cy="101" r="58" fill="#f7f1df" stroke="url(#gold)" stroke-width="14"/>
+  <circle cx="256" cy="411" r="58" fill="#f7f1df" stroke="url(#gold)" stroke-width="14"/>
 
   <rect x="218" y="125" width="76" height="262" rx="38" fill="#f7f1df" stroke="url(#gold)" stroke-width="12"/>
 
   <g clip-path="url(#glass)">
     <rect x="210" y="118" width="92" height="276" fill="#f7f1df"/>
+    <rect x="210" y="132" width="92" height="24" fill="#245fa4"/>
     <path d="M188 145l180 180M188 205l180 180M188 265l180 180M188 325l180 180" fill="none" stroke="#b82d2d" stroke-width="30"/>
     <path d="M188 175l180 180M188 235l180 180M188 295l180 180" fill="none" stroke="#245fa4" stroke-width="30"/>
   </g>
 
   <rect x="206" y="122" width="100" height="18" rx="9" fill="url(#gold)"/>
   <rect x="206" y="372" width="100" height="18" rx="9" fill="url(#gold)"/>
+
+  <text x="138" y="282" fill="url(#gold)" font-family="Georgia, serif" font-size="54" font-weight="700" text-anchor="middle">J</text>
+  <text x="374" y="282" fill="url(#gold)" font-family="Georgia, serif" font-size="54" font-weight="700" text-anchor="middle">J</text>
 
   <circle cx="256" cy="101" r="9" fill="#f7f1df"/>
   <circle cx="256" cy="411" r="9" fill="#f7f1df"/>
