@@ -1,6 +1,16 @@
 import { useId, useState } from 'react'
 
 const steps = ['Elige un servicio', 'Fecha y hora', 'Tus datos', 'Confirma la solicitud']
+const bookingDateFormatter = new Intl.DateTimeFormat('es-MX', {
+  weekday: 'long',
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+})
+const bookingMonthFormatter = new Intl.DateTimeFormat('es-MX', {
+  month: 'long',
+  year: 'numeric',
+})
 
 function getLocalDateString() {
   const date = new Date()
@@ -9,12 +19,7 @@ function getLocalDateString() {
 }
 
 function formatBookingDate(value) {
-  return new Intl.DateTimeFormat('es-MX', {
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  }).format(new Date(`${value}T00:00:00`))
+  return bookingDateFormatter.format(new Date(`${value}T00:00:00`))
 }
 
 function dateToValue(year, month, day) {
@@ -57,8 +62,7 @@ function BookingFlow({ services, storageError, onCancel, onComplete, onSubmitReq
   }
 
   function selectDate(dateValue) {
-    updateDraft('date', dateValue)
-    updateDraft('time', '')
+    setDraft((current) => ({ ...current, date: dateValue, time: '' }))
     setIsTimePickerOpen(true)
   }
 
@@ -125,7 +129,7 @@ function BookingFlow({ services, storageError, onCancel, onComplete, onSubmitReq
                 disabled={isCurrentMonth}
                 onClick={() => setVisibleMonth(new Date(year, month - 1, 1))}
               >‹</button>
-              <strong>{new Intl.DateTimeFormat('es-MX', { month: 'long', year: 'numeric' }).format(visibleMonth)}</strong>
+              <strong>{bookingMonthFormatter.format(visibleMonth)}</strong>
               <button
                 type="button"
                 aria-label="Mes siguiente"

@@ -7,17 +7,17 @@ export default defineConfig({
         react(),
         VitePWA({
             registerType: 'autoUpdate',
-            includeAssets: ['favicon.svg', 'barber-icon.svg'],
+            includeAssets: ['favicon.svg', 'barber-icon.svg', 'pwa-icon.svg'],
             manifest: {
                 name: 'Jesús Juárez Barber',
                 short_name: 'Juárez Barber',
                 description: 'Reserva y administra tus citas de barbería.',
-                theme_color: '#171511',
-                background_color: '#f7f5ef',
+                theme_color: '#e9efea',
+                background_color: '#e9efea',
                 display: 'standalone',
                 start_url: '/',
                 icons: [{
-                    src: '/barber-icon.svg',
+                    src: '/pwa-icon.svg',
                     sizes: 'any',
                     type: 'image/svg+xml',
                     purpose: 'any maskable',
